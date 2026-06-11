@@ -8,14 +8,14 @@
     <h2>Calculator</h2>
     <p class="subtitle">Simple Number Addition</p>
 
-    <form action="add">
-        <label>First Number</label>
-        <input type="text" name="num1">
+    <form action="addAlien">
+        <label>Enter Id :</label>
+        <input type="text" name="aid">
 
-        <label>Second Number</label>
-        <input type="text" name="num2">
+        <label>Enter Name</label>
+        <input type="text" name="aname">
 
-        <input type="submit" value="Calculate">
+        <input type="submit" value="submit">
     </form>
 </div>
 </html>
