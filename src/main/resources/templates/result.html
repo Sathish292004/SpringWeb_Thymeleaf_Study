@@ -1,0 +1,18 @@
+<!--<%@page language="java" %>-->
+
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <link rel="stylesheet" type="text/css" href="/style.css">
+</head>
+<body>
+
+<div class="result-container">
+    <h2>Welcome</h2>
+
+    <p th:text="${alien}"> ${alien} </p>
+
+    <p th:text="'Welcome to the ' + ${course} + ' World'"></p>
+</div>
+
+</body>
+</html>
